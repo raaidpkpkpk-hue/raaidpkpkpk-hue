@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Rida
+# 👋 Hi, I'm Raaid
 
 ### 🎮 Building games, AI tools & websites from Kerala, India 🇮🇳
 
